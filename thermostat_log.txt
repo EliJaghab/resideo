@@ -61958,3 +61958,21 @@
 12/04/26 08:42:02 ET: No GITHUB_TOKEN available for secret update
 12/04/26 08:42:02 ET: Token refreshed
 12/04/26 08:42:03 ET: 70°F, Heat, Cool:68°F, Heat:70°F → SET COOL 68°F
+12/05/26 03:58:31 ET: ERROR: Access token is invalid
+12/05/26 03:58:43 ET: Testing new token...
+12/05/26 03:58:43 ET: Token test failed: 401 - {
+        "code": "Unauthorized",
+        "message": "Authorization has been denied for this request  "
+    
+}
+12/05/26 03:59:00 ET: No 2FA required, continuing...
+12/05/26 03:59:08 ET: OAuth redirect completed
+12/05/26 03:59:08 ET: Auth code extracted successfully
+12/05/26 03:59:08 ET: Exchanging auth code for token...
+12/05/26 03:59:08 ET: Token exchange successful
+12/05/26 03:59:08 ET: Testing new token...
+12/05/26 03:59:08 ET: Token test successful
+12/05/26 03:59:08 ET: New token passed validation test
+12/05/26 03:59:08 ET: No GITHUB_TOKEN available for secret update
+12/05/26 03:59:08 ET: Token refreshed
+12/05/26 03:59:09 ET: 70°F, Heat, Cool:70°F, Heat:67°F → SET COOL 68°F
